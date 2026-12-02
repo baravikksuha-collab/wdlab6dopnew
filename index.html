@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOREALIS - Агентство цифровых продуктов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="pl-curtain pl-l"></div>
+        <div class="pl-curtain pl-r"></div>
+        <div class="pl-flash"></div>
+        <div class="pl-stage">
+            <div class="pl-top"><span>Borealis — Digital Studio</span><span>Minsk / Online</span></div>
+            <div class="pl-word" aria-label="BOREALIS"><i style="--d:0">B</i><i style="--d:1">O</i><i style="--d:2">R</i><i style="--d:3">E</i><i style="--d:4">A</i><i style="--d:5">L</i><i style="--d:6">I</i><i style="--d:7">S</i><sup>®</sup></div>
+            <div class="pl-bottom">
+                <span class="pl-note">Загружаю коллекцию</span>
+            </div>
+            <div class="pl-bar"><div class="pl-progress" id="progress"></div></div>
+        </div>
+    </div>
+
+    <!-- ПРОГРЕСС СКРОЛЛА -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ВЕРХНЕЕ МЕНЮ (всегда открыто, в строку) -->
+    <header class="topbar" id="topbar">
+        <nav class="topnav" aria-label="Меню сайта">
+            <a href="#top" class="nav-link" data-sec="top"><i>01</i><span>Главная</span></a>
+            <a href="#cases" class="nav-link" data-sec="cases"><i>02</i><span>Кейсы</span></a>
+            <a href="#technologies" class="nav-link" data-sec="technologies"><i>03</i><span>Технологии</span></a>
+        </nav>
+    </header>
+
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#" class="modal-close">&times;</a>
+            <h3 class="modal-title">Обсудить проект</h3>
+            <p class="modal-subtitle">Оставьте контакты — вернусь с ответом в течение 24 часов</p>
+
+            <form action="#" class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Телефон или Telegram</label>
+                    <input type="text" id="phone" placeholder="+375 (29) 123-45-67" required>
+                </div>
+                <div class="input-group">
+                    <label for="message">Пожелания к проекту</label>
+                    <textarea id="message" rows="3" placeholder="Хочу крутой сайт для..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span>Отправить заявку</span>
+                </button>
+            </form>
+
+            <div class="modal-footer">
+                <span>Или напишите мне напрямую:</span>
+                <a href="https://t.me/kseeny" target="_blank">Ксения / tg @kseeny</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- СЕКЦИЯ 1 -->
+    <main class="agency-split" id="top">
+
+        <section class="left-panel">
+
+            <div class="bg-pattern">
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+                <div class="bg-row">BOREALIS BOREALIS BOREALIS BOREALIS</div>
+            </div>
+
+            <!-- ЛОГОТИП ТОЛЬКО НА ГЛАВНОМ ЭКРАНЕ + ЛИНИЯ ДО ФОТО -->
+            <div class="hero-brand">
+                <div class="logo">BOREALIS<span>®</span></div>
+            </div>
+
+            <div class="hero-content">
+                <h1 class="title">
+                    <span class="reveal-line">Мы создаем</span><br>
+                    <span class="reveal-line accent-text">цифровые</span><br>
+                    <span class="reveal-line">продукты</span>
+                </h1>
+
+                <div class="description-wrapper">
+                    <p class="description">
+                        <span class="text-accent">BOREALIS</span> — студия цифрового дизайна, мы относимся к работе с трепетом и создаем интерфейсы, которые продают<br>
+                        Основатель — <span class="text-light">Ксения Боровик</span>
+                    </p>
+                </div>
+
+                <div class="action-group mt-large">
+                    <a href="#contact-modal" class="btn btn-primary">
+                        <span>Обсудить проект</span>
+                    </a>
+                    <a href="#cases" class="btn btn-secondary">
+                        <span>Смотреть кейсы</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- НЕПРЕРЫВНАЯ БЕСШОВНАЯ БЕГУЩАЯ СТРОКА -->
+            <div class="marquee">
+                <div class="marquee-track">
+                    <div class="marquee-content">
+                        <span>UX/UI ДИЗАЙН</span> <span class="star">✱</span>
+                        <span>РАЗРАБОТКА</span> <span class="star">✱</span>
+                        <span>БРЕНДИНГ</span> <span class="star">✱</span>
+                        <span>АРТ-ДИРЕКШН</span> <span class="star">✱</span>
+                    </div>
+                    <div class="marquee-content" aria-hidden="true">
+                        <span>UX/UI ДИЗАЙН</span> <span class="star">✱</span>
+                        <span>РАЗРАБОТКА</span> <span class="star">✱</span>
+                        <span>БРЕНДИНГ</span> <span class="star">✱</span>
+                        <span>АРТ-ДИРЕКШН</span> <span class="star">✱</span>
+                    </div>
+                    <div class="marquee-content" aria-hidden="true">
+                        <span>UX/UI ДИЗАЙН</span> <span class="star">✱</span>
+                        <span>РАЗРАБОТКА</span> <span class="star">✱</span>
+                        <span>БРЕНДИНГ</span> <span class="star">✱</span>
+                        <span>АРТ-ДИРЕКШН</span> <span class="star">✱</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="right-panel">
+            <div class="image-wrapper">
+                <img src="me.jpg" alt="Ксения Боровик" class="img-main">
+                <img src="me2.jpg" alt="Ксения Боровик" class="img-hover">
+
+                <div class="image-tag">
+                    <span class="love-trigger">
+                        СДЕЛАНО С ЛЮБОВЬЮ
+                        <span class="love-hearts" aria-hidden="true">
+                            <i class="heart h1">♥</i>
+                            <i class="heart h2">♥</i>
+                            <i class="heart h3">♥</i>
+                        </span>
+                    </span>
+                    <span>МИНСК / ОНЛАЙН</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- СЕКЦИЯ 2 -->
+    <section class="achievements-slider" id="cases">
+
+        <div class="slider-container">
+
+            <!-- КОЛОНКА 1 -->
+            <div class="slide">
+                <div class="slide-dark-bg"></div>
+                <div class="slide-word">АРХИТЕКТУРА</div>
+
+                <div class="slide-content">
+                    <div class="s-num">100%</div>
+                    <h3>Архитектура бренда</h3>
+                    <p>Выстраиваем прочный фундамент из стратегии и аналитики, на котором держится весь ваш бизнес</p>
+                </div>
+
+                <div class="slide-scene scene-city">
+                    <div class="building b1"><div class="win"></div><div class="win"></div><div class="win"></div><div class="win"></div></div>
+                    <div class="building b2"><div class="win"></div><div class="win"></div><div class="win"></div><div class="win"></div><div class="win"></div></div>
+                    <div class="building b3"><div class="win"></div><div class="win"></div><div class="win"></div></div>
+                </div>
+            </div>
+
+            <!-- КОЛОНКА 2 -->
+            <div class="slide">
+                <div class="slide-dark-bg"></div>
+                <div class="slide-word">СКОРОСТЬ</div>
+
+                <div class="slide-content">
+                    <div class="s-num">0.8s</div>
+                    <h3>Безупречный код</h3>
+                    <p>Чистая верстка и загрузка быстрее одной секунды без багов</p>
+                </div>
+
+                <div class="slide-scene scene-runway" aria-hidden="true">
+                    <div class="rw-spot"></div>
+                    <div class="rw-spot s2"></div>
+                    <div class="rw-floor">
+                        <i class="rw-bar"></i><i class="rw-bar"></i><i class="rw-bar"></i><i class="rw-bar"></i><i class="rw-bar"></i>
+                        <i class="rw-center"></i>
+                        <i class="rw-orb"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- КОЛОНКА 3 -->
+            <div class="slide">
+                <div class="slide-dark-bg"></div>
+                <div class="slide-word">ПРИЗНАНИЕ</div>
+
+                <div class="slide-content">
+                    <div class="s-num">12</div>
+                    <h3>Мировые награды</h3>
+                    <p>Наши интерфейсы отмечают на Awwwards, Behance и CSS Awards</p>
+                </div>
+
+                <div class="slide-scene scene-press" aria-hidden="true">
+                    <div class="pw-wall">
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                        <div class="pw-row">BOREALIS ® BOREALIS ® BOREALIS ® BOREALIS ®</div>
+                    </div>
+                    <i class="flash f1"></i><i class="flash f2"></i><i class="flash f3"></i><i class="flash f4"></i><i class="flash f5"></i>
+                    <div class="pw-frame"><b></b><b></b><b></b><b></b><em>Press / Live</em></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 3: ИНСТРУМЕНТАРИЙ -->
+    <section class="tech-section" id="technologies">
+        <canvas class="aurora" id="aurora" aria-hidden="true"></canvas>
+        <div class="tech-header">
+            <h2 class="tech-title">Чем я <span class="accent-text">собираю проекты</span></h2>
+        </div>
+
+        <div class="tgrid">
+            <article class="tcard" tabindex="0" role="button" aria-expanded="false">
+                <div class="tcard-front">
+                    <h3 class="tc-title">Визуальный язык</h3>
+                    <p class="tc-desc">Цвет, шрифт и сетка, собранные в систему, — чтобы каждый экран выглядел как часть одной коллекции</p>
+                    <span class="tc-big">01</span>
+                    <ul class="tc-tags"><li>Figma</li><li>Photoshop</li><li>Illustrator</li></ul>
+                </div>
+                <div class="tcard-back tb">
+                    <div class="tb-label">Палитра</div>
+                    <div class="sw-row">
+                        <div class="sw"><i style="background:#0A1128"></i><b>Navy</b><span>#0A1128</span></div>
+                        <div class="sw"><i style="background:#C6A87C"></i><b>Gold</b><span>#C6A87C</span></div>
+                        <div class="sw"><i style="background:#F4F1EA"></i><b>Cream</b><span>#F4F1EA</span></div>
+                    </div>
+                    <div class="tb-label">Шрифты</div>
+                    <div class="type-row"><span class="t-a">Aa</span><span class="t-b">Aa</span><p><b>Unbounded</b> — заголовки<br><b>IBM Plex Mono</b> — текст</p></div>
+                    <div class="tb-label">Сетка 12 колонок</div>
+                    <div class="gd"><div class="gd-cols"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div><div class="gd-blocks"><i class="gd-b a" style="--i:0"></i><i class="gd-b b" style="--i:1"></i><i class="gd-b c" style="--i:2"></i><i class="gd-b d" style="--i:3"></i><i class="gd-b e" style="--i:4"></i><i class="gd-b f" style="--i:5"></i></div></div>
+                </div>
+                <span class="tc-hint"></span>
+            </article>
+
+            <article class="tcard" tabindex="0" role="button" aria-expanded="false">
+                <div class="tcard-front">
+                    <h3 class="tc-title">Живой интерфейс</h3>
+                    <p class="tc-desc">Чистая вёрстка и анимации, которые одинаково работают на телефоне и на большом мониторе</p>
+                    <span class="tc-big">02</span>
+                    <ul class="tc-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                </div>
+                <div class="tcard-back tb">
+                    <div class="tb-label">Как это пишется</div>
+                    <div class="code-win">
+                        <div class="code-bar"><i></i><i></i><i></i><span>button.css</span></div>
+                        <pre class="code"><span class="ln" style="--i:0"><span class="c-sel">.btn</span> {</span>
+<span class="ln" style="--i:1">  <span class="c-val">background-size: 0 100%;</span></span>
+<span class="ln" style="--i:2">  <span class="c-val">transition: background-size .5s;</span></span>
+<span class="ln" style="--i:3">}</span>
+<span class="ln" style="--i:4"><span class="c-sel">.btn:hover</span> {</span>
+<span class="ln" style="--i:5">  <span class="c-val">background-size: 100% 100%;</span></span>
+<span class="ln" style="--i:6">}<span class="caret"></span></span></pre>
+                    </div>
+                    <div class="tb-label">Живой пример</div>
+                    <button class="demo" type="button">Наведи на меня</button>
+                </div>
+                <span class="tc-hint"></span>
+            </article>
+
+            <article class="tcard" tabindex="0" role="button" aria-expanded="false">
+                <div class="tcard-front">
+                    <h3 class="tc-title">От брифа до релиза</h3>
+                    <p class="tc-desc">Нейросети для идей, скрипты для рутины и понятный план, в котором никто не теряется</p>
+                    <span class="tc-big">03</span>
+                    <ul class="tc-tags"><li>Нейросети</li><li>Python</li><li>Kanban</li></ul>
+                </div>
+                <div class="tcard-back tb">
+                    <div class="tb-label">Путь проекта</div>
+                    <ol class="flow">
+                        <li style="--i:0"><b>Бриф</b><span>цели, аудитория, сроки</span></li>
+                        <li style="--i:1"><b>Референсы</b><span>нейросети собирают идеи</span></li>
+                        <li style="--i:2"><b>Макет</b><span>Figma и дизайн-система</span></li>
+                        <li style="--i:3"><b>Вёрстка</b><span>адаптив и анимации</span></li>
+                        <li style="--i:4"><b>Тестирование</b><span>проверка на всех экранах</span></li>
+                        <li style="--i:5"><b>Релиз</b><span>запуск и правки</span></li>
+                    </ol>
+                </div>
+                <span class="tc-hint"></span>
+            </article>
+        </div>
+
+        <!-- ПОДВАЛ -->
+        <footer class="site-footer" id="contacts">
+            <div class="footer-slim">
+                <div class="fs-left">
+                    <span class="fs-logo">BOREALIS<sup>®</sup></span>
+                   </div>
+                <div class="fs-right">
+                    
+                    <a class="fs-pill" href="https://t.me/kseeny" target="_blank" rel="noopener">Telegram / @kseeny</a>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
